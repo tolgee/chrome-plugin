@@ -70,7 +70,7 @@ jobs:
           echo "TOLGEE_IMAGE=tolgee/tolgee:e2e-branch" >> "$GITHUB_ENV"
 
       # tolgee-js is a pnpm workspace; e2e/setup/tolgeeJs.ts clones and builds it.
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
         with:
           version: 8
 
